@@ -1,0 +1,8 @@
+architecture,final_yield,final_ci95,mean_auc,auc_ci95,auc_regret_fail_of_50
+Hetero. Shared-DB,0.5009,0.0258,0.4459,0.0223,10
+Homo. RBF-0.14,0.5047,0.0221,0.4603,0.0229,1
+Homo. RBF-0.22,0.4531,0.0225,0.4017,0.0227,30
+Homo. RBF-0.35,0.5252,0.0281,0.4061,0.0227,29
+Homo. Matern-3/2,0.4939,0.0225,0.4357,0.0223,13
+Private Modular,0.4604,0.0219,0.4174,0.0200,27
+Private Isolated,0.4786,0.0238,0.4155,0.0210,25
